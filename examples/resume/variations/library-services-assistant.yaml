@@ -1,0 +1,8 @@
+bio: Library aide with experience supporting patrons and coordinating family reading groups.
+skills: [patron-support, program-coordination, scheduling]
+experience:
+  - ref: maple-branch
+    notes: [public-service, events-tailored]
+education:
+  - ref: community-college
+projects: [seed-library]

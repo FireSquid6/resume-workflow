@@ -1,0 +1,7 @@
+skills: [collection-care, patron-support, scheduling]
+experience:
+  - ref: maple-branch
+    notes: [shelving, public-service, events]
+education:
+  - ref: community-college
+projects: [seed-library]

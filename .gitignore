@@ -1,0 +1,6 @@
+# Applicant data, job postings, logs, and generated documents stay local.
+/workspace/
+/output/
+/node_modules/
+/.direnv/
+/.env*

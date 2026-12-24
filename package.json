@@ -1,0 +1,25 @@
+{
+  "name": "resume-workflow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "init:resume": "bun scripts/resume.ts init",
+    "check:resume": "bun scripts/resume.ts check",
+    "export:resume": "bun scripts/resume.ts export",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "docx": "^9.16.2",
+    "js-yaml": "^5.0.0",
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^6.5.438",
+    "pdfkit": "^0.20.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/pdfkit": "^0.17.7",
+    "typescript": "5.9.3"
+  }
+}

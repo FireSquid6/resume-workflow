@@ -1,0 +1,10 @@
+company: Exampleville Library, Maple Branch
+role: Library Aide
+dates: '2022 – Present'
+notes:
+  public-service: Helped patrons locate materials and use the library's self-service kiosks.
+  events: Scheduled monthly reading groups and prepared activities for families.
+  events-tailored:
+    variant-of: events
+    text: Coordinated monthly family reading groups, from scheduling to activity preparation.
+  shelving: Shelved returned materials and flagged damaged copies for repair.
